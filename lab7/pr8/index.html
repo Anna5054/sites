@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Гід по кавових напоях: пропорції еспресо, молока та піни">
+  <title>Гід по кавових напоях</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <p class="logo">Кавовий гід</p>
+    <nav class="menu" id="menu">
+      <a href="#about">Про каву</a>
+      <a href="#drinks">Напої</a>
+      <a href="#table">Порівняння</a>
+      <a href="#my">Мій список</a>
+    </nav>
+  </header>
+
+  <div class="hero" id="about">
+    <div>
+      <h1>Що у вашій чашці?</h1>
+      <p>Еспресо, молоко та піна в різних пропорціях дають різні напої.</p>
+    </div>
+    <img src="cup.svg" alt="Чашка гарячої кави" width="260" height="260">
+  </div>
+
+  <main>
+    <section id="drinks">
+      <h2>Напої та їх пропорції</h2>
+    <div class="controls">
+      <button class="filter active" data-filter="all">Усі</button>
+      <button class="filter" data-filter="strong">Без молока</button>
+      <button class="filter" data-filter="milk">З молоком</button>
+    </div>
+      <div class="grid">
+      <article class="card" data-type="strong">
+        <div class="cup">
+        <div class="layer e" style="height: 30%">еспресо</div>
+        </div>
+        <h3>Еспресо</h3>
+        <p>Міцна основа для більшості кавових напоїв.</p>
+      </article>
+      <article class="card" data-type="strong">
+        <div class="cup">
+        <div class="layer e" style="height: 25%">еспресо</div>
+        <div class="layer w" style="height: 65%">вода</div>
+        </div>
+        <h3>Американо</h3>
+        <p>Еспресо, розведений гарячою водою.</p>
+      </article>
+      <article class="card" data-type="milk">
+        <div class="cup">
+        <div class="layer e" style="height: 30%">еспресо</div>
+        <div class="layer m" style="height: 30%">молоко</div>
+        <div class="layer f" style="height: 30%">піна</div>
+        </div>
+        <h3>Капучино</h3>
+        <p>Рівні частини кави, молока та піни.</p>
+      </article>
+      <article class="card" data-type="milk">
+        <div class="cup">
+        <div class="layer e" style="height: 17%">еспресо</div>
+        <div class="layer m" style="height: 60%">молоко</div>
+        <div class="layer f" style="height: 13%">піна</div>
+        </div>
+        <h3>Лате</h3>
+        <p>Ніжний напій, у якому багато молока.</p>
+      </article>
+      <article class="card" data-type="milk">
+        <div class="cup">
+        <div class="layer e" style="height: 33%">еспресо</div>
+        <div class="layer m" style="height: 52%">молоко</div>
+        <div class="layer f" style="height: 10%">піна</div>
+        </div>
+        <h3>Флет вайт</h3>
+        <p>Виразний смак кави й тонкий шар піни.</p>
+      </article>
+      <article class="card" data-type="milk">
+        <div class="cup">
+        <div class="layer c" style="height: 20%">шоколад</div>
+        <div class="layer e" style="height: 25%">еспресо</div>
+        <div class="layer m" style="height: 35%">молоко</div>
+        <div class="layer f" style="height: 12%">піна</div>
+        </div>
+        <h3>Мокачино</h3>
+        <p>Кава з молоком і шоколадом.</p>
+      </article>
+      </div>
+    </section>
+
+    <section id="table">
+      <h2>Порівняння напоїв</h2>
+      <div class="table-box">
+        <table>
+          <tr><th>Напій</th><th>Порцій еспресо</th><th>Молоко</th><th>Піна</th><th>Міцність</th></tr>
+          <tr><td>Еспресо</td><td>1</td><td>немає</td><td>немає</td><td>висока</td></tr>
+          <tr><td>Капучино</td><td>1</td><td>помірно</td><td>багато</td><td>середня</td></tr>
+          <tr><td>Лате</td><td>1</td><td>багато</td><td>трохи</td><td>м’яка</td></tr>
+          <tr><td>Флет вайт</td><td>2</td><td>помірно</td><td>тонка</td><td>висока</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section id="my">
+      <h2>Мій список напоїв</h2>
+      <form id="form">
+        <input type="text" id="name" placeholder="Назва напою">
+        <button type="submit">Додати</button>
+      </form>
+      <p id="message"></p>
+      <ul id="list"></ul>
+      <button id="theme">Змінити тему</button>
+    </section>
+  </main>
+
+  <footer>Виконала: Герасимчук Анна, група 21-ІСТ · 2026</footer>
+  <script src="script.js"></script>
+</body>
+</html>
